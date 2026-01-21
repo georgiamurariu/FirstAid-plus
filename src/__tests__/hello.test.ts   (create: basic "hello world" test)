@@ -1,0 +1,15 @@
+{
+  "scripts": {
+    "test": "jest"
+  }
+}
+
+module.exports = {
+  testEnvironment: "node",
+  moduleFileExtensions: ["js", "ts"],
+  testMatch: ["**/__tests__/**/*.test.(js|ts)"]
+};
+
+test('hello world', () => {
+  expect('hello world').toBe('hello world');
+});

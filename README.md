@@ -1,50 +1,62 @@
-# Welcome to your Expo app 👋
+# FirstAidPlus
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+FirstAidPlus is a mobile application designed to provide quick access to first aid guides, nearby hospitals, and emergency services. Built with Expo and React Native, it aims to assist users in critical situations by offering reliable and easy-to-use tools.
 
-## Get started
+## Features
 
-1. Install dependencies
+- **First Aid Guides**: Step-by-step instructions for handling various medical emergencies.
+- **Hospital Locator**: Find nearby hospitals and view details such as contact information and location on a map.
+- **Emergency Call**: Quickly contact emergency services with a single tap.
+- **Health Log**: Record and manage incidents for future reference.
+- **Profile Management**: Store and update medical information securely.
 
+## Installation
+
+1. Clone the repository:
+   ```bash
+   git clone <repository-url>
+   cd FirstAidPlus
+   ```
+
+2. Install dependencies:
    ```bash
    npm install
    ```
 
-2. Start the app
-
+3. Start the app:
    ```bash
    npx expo start
    ```
 
-In the output, you'll find options to open the app in a
+## Testing
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
-
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
-
-## Get a fresh project
-
-When you're ready, run:
-
+Run the test suite to ensure everything is working correctly:
 ```bash
-npm run reset-project
+npm test
 ```
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+## Contribution
 
-## Learn more
+We welcome contributions! To get started:
 
-To learn more about developing your project with Expo, look at the following resources:
+1. Fork the repository.
+2. Create a new branch for your feature or bug fix:
+   ```bash
+   git checkout -b feature/your-feature-name
+   ```
+3. Commit your changes and push to your fork.
+4. Open a pull request describing your changes.
+
+## Learn More
+
+To learn more about developing with Expo, check out the following resources:
 
 - [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
 - [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
 
-## Join the community
+## Join the Community
 
-Join our community of developers creating universal apps.
+Join our community of developers creating universal apps:
 
 - [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
 - [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.

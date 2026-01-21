@@ -1,0 +1,24 @@
+{
+  "scripts": {
+    "test": "jest"
+  },
+  "jest": {
+    "testEnvironment": "node",
+    "moduleFileExtensions": ["js", "ts", "json", "node"],
+    "transform": {
+      "^.+\\.ts$": "ts-jest"
+    }
+  }
+}
+
+module.exports = {
+  testEnvironment: 'node',
+  moduleFileExtensions: ['js', 'ts', 'json', 'node'],
+  transform: {
+    '^.+\\.ts$': 'ts-jest'
+  }
+};
+
+test('hello world!', () => {
+  expect('hello world').toBe('hello world');
+});

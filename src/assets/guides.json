@@ -1,0 +1,378 @@
+[
+  {
+    "id": "unconscious-person",
+    "title": "Unconscious person",
+    "category": "Basic",
+    "overviewText": "An unconscious person is someone who is not awake and does not respond to voice, touch, or pain. Loss of consciousness can occur suddenly and may be caused by fainting, head injury, lack of oxygen, low blood sugar, poisoning, stroke, or heart problems. An unconscious person is always considered a medical emergency because they cannot protect their airway.",
+    "whenToUse": [
+      "The person does not respond when you speak loudly or tap their shoulders",
+      "The person appears asleep but cannot be woken",
+      "The person suddenly collapses or faints"
+    ],
+    "whenNotToUse": [
+      "The person is awake and answering questions",
+      "The person is responsive and breathing normally"
+    ],
+    "keywords": ["unconscious", "recovery position", "fainting"],
+    "steps": [
+      { "stepNumber": 1, "title": "Ensure safety", "description": "Make sure the area is safe for you and the person (traffic, fire, electricity)." },
+      { "stepNumber": 2, "title": "Check responsiveness", "description": "Check responsiveness by talking loudly and gently shaking the shoulders." },
+      { "stepNumber": 3, "title": "Open airway & check breathing", "description": "Open the airway and check breathing for no more than 10 seconds." },
+      { "stepNumber": 4, "title": "Call emergency services", "description": "Call emergency services immediately if there is no response or abnormal breathing." },
+      { "stepNumber": 5, "title": "Recovery position or CPR", "description": "If breathing normally, place the person in the recovery position and monitor. If not breathing, begin CPR immediately." }
+    ],
+    "videoText": "Instructional video coming soon.",
+    "quiz": [
+      { "q": "What is the FIRST thing you should do when you find an unconscious person?", "a": "Check if the area is safe" },
+      { "q": "How long should you check breathing?", "a": "Maximum 10 seconds" },
+      { "q": "If the person is breathing normally, what should you do?", "a": "Place them in recovery position" }
+    ]
+  },
+  {
+    "id": "cpr-basics",
+    "title": "CPR Basics",
+    "category": "Basic",
+    "overviewText": "Cardiopulmonary Resuscitation (CPR) is an emergency procedure that helps circulate blood and oxygen when the heart has stopped beating or the person is not breathing normally. CPR can keep vital organs alive until professional help arrives.",
+    "whenToUse": [
+      "The person is unresponsive",
+      "The person is not breathing or is gasping abnormally"
+    ],
+    "whenNotToUse": [
+      "The person is conscious",
+      "The person is breathing normally"
+    ],
+    "keywords": ["cpr", "cardiac arrest"],
+    "steps": [
+      { "stepNumber": 1, "title": "Call for help", "description": "Call emergency services or ask someone else to call." },
+      { "stepNumber": 2, "title": "Hand position", "description": "Place the heel of one hand in the center of the chest, other hand on top." },
+      { "stepNumber": 3, "title": "Compress", "description": "Push hard and fast at a rate of 100–120 compressions per minute. Allow full recoil." },
+      { "stepNumber": 4, "title": "Continue", "description": "Continue until help arrives or the person shows signs of life." }
+    ],
+    "videoText": "Instructional video coming soon.",
+    "quiz": [
+      { "q": "When should CPR be started?", "a": "When the person is unresponsive and not breathing normally" },
+      { "q": "Where do you place your hands during CPR?", "a": "In the center of the chest" },
+      { "q": "What is the correct compression rate?", "a": "100–120/min" }
+    ]
+  },
+  {
+    "id": "heimlich-maneuver",
+    "title": "Heimlich maneuver",
+    "category": "Basic",
+    "overviewText": "The Heimlich maneuver is a first-aid technique used to remove a foreign object blocking a person’s airway. It is used when choking prevents normal breathing.",
+    "whenToUse": [
+      "The person cannot breathe, speak, or cough",
+      "The person is holding their throat",
+      "The person is turning blue or losing consciousness"
+    ],
+    "whenNotToUse": [
+      "The person can cough or speak",
+      "The person is breathing adequately"
+    ],
+    "keywords": ["heimlich", "abdominal thrusts", "choking"],
+    "steps": [
+      { "stepNumber": 1, "title": "Position yourself", "description": "Stand behind the person and wrap your arms around their waist." },
+      { "stepNumber": 2, "title": "Make a fist", "description": "Make a fist and place it just above the belly button." },
+      { "stepNumber": 3, "title": "Perform thrusts", "description": "Grasp your fist with the other hand and thrust inward and upward until object is expelled." },
+      { "stepNumber": 4, "title": "If unconscious", "description": "If the person becomes unconscious, start CPR." }
+    ],
+    "videoText": "Instructional video coming soon.",
+    "quiz": [
+      { "q": "When should you perform the Heimlich maneuver?", "a": "When the person cannot breathe or speak" },
+      { "q": "Where should your fist be placed?", "a": "Above the belly button" },
+      { "q": "If the person becomes unconscious, what should you do?", "a": "Start CPR" }
+    ]
+  },
+  {
+    "id": "bleeding",
+    "title": "Bleeding",
+    "category": "Trauma",
+    "overviewText": "Bleeding occurs when blood escapes from damaged blood vessels. Severe bleeding can be life-threatening and must be controlled quickly.",
+    "whenToUse": [
+      "Blood is flowing steadily or spurting",
+      "Clothing is soaked with blood",
+      "Bleeding does not stop on its own"
+    ],
+    "whenNotToUse": [
+      "Minor cuts or scrapes with minimal bleeding"
+    ],
+    "keywords": ["bleeding", "haemorrhage"],
+    "steps": [
+      { "stepNumber": 1, "title": "Apply pressure", "description": "Apply firm direct pressure to the wound using cloth or bandage." },
+      { "stepNumber": 2, "title": "Elevate", "description": "Elevate the injured area if possible." },
+      { "stepNumber": 3, "title": "Do not remove embedded objects", "description": "Do not remove objects stuck in the wound; stabilize and seek help." },
+      { "stepNumber": 4, "title": "Call for help", "description": "Call emergency services if bleeding cannot be controlled." }
+    ],
+    "videoText": "Instructional video coming soon.",
+    "quiz": [
+      { "q": "What is the best way to stop severe bleeding?", "a": "Apply direct pressure" },
+      { "q": "What should you do if an object is stuck in the wound?", "a": "Press around it" },
+      { "q": "When should you call emergency services?", "a": "When bleeding is severe or uncontrollable" }
+    ]
+  },
+  {
+    "id": "fractures",
+    "title": "Fractures",
+    "category": "Trauma",
+    "overviewText": "A fracture is a broken bone. It can occur due to falls, accidents, or strong impacts.",
+    "whenToUse": [
+      "Severe pain",
+      "Swelling or deformity",
+      "Inability to move the limb"
+    ],
+    "whenNotToUse": [
+      "Minor bruises or soreness without pain"
+    ],
+    "keywords": ["fracture", "broken bone"],
+    "steps": [
+      { "stepNumber": 1, "title": "Keep still", "description": "Keep the person still and calm." },
+      { "stepNumber": 2, "title": "Immobilize", "description": "Immobilize the injured area using splints or padding without forcing position." },
+      { "stepNumber": 3, "title": "Cold pack", "description": "Apply a cold pack wrapped in cloth to reduce swelling." },
+      { "stepNumber": 4, "title": "Seek help", "description": "Arrange transport to a medical facility." }
+    ],
+    "videoText": "Instructional video coming soon.",
+    "quiz": [
+      { "q": "What is a sign of a possible fracture?", "a": "Severe pain and deformity" },
+      { "q": "Should you try to straighten a broken limb?", "a": "No" },
+      { "q": "Why should you immobilize a fracture?", "a": "Prevent further injury" }
+    ]
+  },
+  {
+    "id": "burns",
+    "title": "Burns",
+    "category": "Trauma",
+    "overviewText": "Burns are injuries caused by heat, chemicals, electricity, or radiation. The severity depends on depth and size.",
+    "whenToUse": [
+      "Red, blistered, or painful skin",
+      "Chemical or electrical exposure"
+    ],
+    "whenNotToUse": [
+      "Very small, mild redness only"
+    ],
+    "keywords": ["burn", "scald"],
+    "steps": [
+      { "stepNumber": 1, "title": "Remove from source", "description": "Remove the person from the heat source." },
+      { "stepNumber": 2, "title": "Cool", "description": "Cool the burn with running water for 20 minutes." },
+      { "stepNumber": 3, "title": "Remove tight items", "description": "Remove rings or jewelry if not stuck." },
+      { "stepNumber": 4, "title": "Cover", "description": "Cover with a clean, non-adhesive dressing. Do not pop blisters." }
+    ],
+    "videoText": "Instructional video coming soon.",
+    "quiz": [
+      { "q": "What is the FIRST thing to do for a burn?", "a": "Cool with running water" },
+      { "q": "How long should you cool a burn?", "a": "20 minutes" },
+      { "q": "What should you NOT do?", "a": "Pop blisters" }
+    ]
+  },
+  {
+    "id": "sprains",
+    "title": "Sprains",
+    "category": "Trauma",
+    "overviewText": "A sprain is an injury to ligaments caused by overstretching or twisting a joint.",
+    "whenToUse": [
+      "Pain, swelling, or bruising around a joint"
+    ],
+    "whenNotToUse": [
+      "Suspected fracture"
+    ],
+    "keywords": ["sprain", "ligament"],
+    "steps": [
+      { "stepNumber": 1, "title": "Rest", "description": "Avoid using the injured joint." },
+      { "stepNumber": 2, "title": "Ice", "description": "Apply ice for 15–20 minutes." },
+      { "stepNumber": 3, "title": "Compress", "description": "Compress gently with an elastic bandage." },
+      { "stepNumber": 4, "title": "Elevate", "description": "Elevate above heart level to reduce swelling." }
+    ],
+    "videoText": "Instructional video coming soon.",
+    "quiz": [
+      { "q": "What structure is injured in a sprain?", "a": "Ligament" },
+      { "q": "Which action helps reduce swelling?", "a": "Ice" },
+      { "q": "What does RICE stand for?", "a": "Rest, Ice, Compression, Elevation" }
+    ]
+  },
+  {
+    "id": "head-injury",
+    "title": "Head injury",
+    "category": "Trauma",
+    "overviewText": "A head injury is any trauma to the head that may affect the brain.",
+    "whenToUse": [
+      "Blow to the head",
+      "Confusion, dizziness, nausea"
+    ],
+    "whenNotToUse": [
+      "No symptoms after a minor impact"
+    ],
+    "keywords": ["head injury", "concussion"],
+    "steps": [
+      { "stepNumber": 1, "title": "Keep still", "description": "Keep the person still and calm." },
+      { "stepNumber": 2, "title": "Monitor", "description": "Monitor for vomiting, increasing drowsiness, or confusion." },
+      { "stepNumber": 3, "title": "Do not give food or drink", "description": "Avoid giving anything if concussion is possible." },
+      { "stepNumber": 4, "title": "Seek medical care", "description": "Get professional assessment for worrying symptoms." }
+    ],
+    "videoText": "Instructional video coming soon.",
+    "quiz": [
+      { "q": "Which symptom is concerning after a head injury?", "a": "Confusion or vomiting" },
+      { "q": "Should you give food or drink after a head injury?", "a": "No" }
+    ]
+  },
+  {
+    "id": "allergies",
+    "title": "Allergies",
+    "category": "Medical",
+    "overviewText": "An allergic reaction occurs when the immune system reacts strongly to a substance.",
+    "whenToUse": [
+      "Swelling, rash, itching",
+      "Difficulty breathing"
+    ],
+    "whenNotToUse": [
+      "Mild, known reactions only"
+    ],
+    "keywords": ["allergy", "anaphylaxis"],
+    "steps": [
+      { "stepNumber": 1, "title": "Remove allergen", "description": "Remove the allergen if possible." },
+      { "stepNumber": 2, "title": "Use epinephrine", "description": "Use epinephrine (EpiPen) if prescribed for severe reactions." },
+      { "stepNumber": 3, "title": "Call emergency services", "description": "Call emergency services for severe breathing difficulty or swelling." }
+    ],
+    "videoText": "Instructional video coming soon.",
+    "quiz": [
+      { "q": "What is a sign of a severe allergic reaction?", "a": "Swelling of lips or throat" },
+      { "q": "What medication is used for severe allergies?", "a": "Epinephrine (EpiPen)" }
+    ]
+  },
+  {
+    "id": "asthma",
+    "title": "Asthma",
+    "category": "Medical",
+    "overviewText": "Asthma is a condition that causes narrowing of the airways, leading to breathing difficulty.",
+    "whenToUse": [
+      "Wheezing, chest tightness, shortness of breath"
+    ],
+    "whenNotToUse": [
+      "Normal breathing"
+    ],
+    "keywords": ["asthma", "inhaler"],
+    "steps": [
+      { "stepNumber": 1, "title": "Sit upright", "description": "Help the person sit comfortably upright." },
+      { "stepNumber": 2, "title": "Use inhaler", "description": "Assist with inhaler or spacer as prescribed." },
+      { "stepNumber": 3, "title": "Call emergency services", "description": "If there is no improvement or severe distress." }
+    ],
+    "videoText": "Instructional video coming soon.",
+    "quiz": [
+      { "q": "Best position during an asthma attack?", "a": "Sitting upright" },
+      { "q": "What helps open airways?", "a": "Inhaler" }
+    ]
+  },
+  {
+    "id": "diabetic-emergencies",
+    "title": "Diabetic emergencies",
+    "category": "Medical",
+    "overviewText": "Dangerous changes in blood sugar levels, either too low (hypoglycaemia) or too high (hyperglycaemia).",
+    "whenToUse": [
+      "Confusion, sweating, shaking",
+      "Loss of consciousness"
+    ],
+    "whenNotToUse": [
+      "Person feels normal"
+    ],
+    "keywords": ["diabetes", "hypoglycaemia"],
+    "steps": [
+      { "stepNumber": 1, "title": "Give sugar if conscious", "description": "Give a sugary drink or glucose gel if the person can swallow." },
+      { "stepNumber": 2, "title": "Monitor", "description": "Monitor response and repeat if needed." },
+      { "stepNumber": 3, "title": "Call emergency services", "description": "Call if the person becomes unconscious or does not improve." }
+    ],
+    "videoText": "Instructional video coming soon.",
+    "quiz": [
+      { "q": "Which symptom suggests low blood sugar?", "a": "Sweating and shaking" },
+      { "q": "If the person is conscious and hypoglycemic, what should you give?", "a": "Sugar or juice" }
+    ]
+  },
+  {
+    "id": "poisoning",
+    "title": "Poisoning",
+    "category": "Medical",
+    "overviewText": "Poisoning occurs when harmful substances enter the body.",
+    "whenToUse": [
+      "Ingestion of chemicals, pills, or toxic substances"
+    ],
+    "whenNotToUse": [
+      "Mild stomach discomfort only"
+    ],
+    "keywords": ["poisoning", "ingestion"],
+    "steps": [
+      { "stepNumber": 1, "title": "Remove source", "description": "Move the person away from the source if safe." },
+      { "stepNumber": 2, "title": "Do not induce vomiting", "description": "Do not make the person vomit unless instructed by poison control." },
+      { "stepNumber": 3, "title": "Call poison centre", "description": "Call emergency or poison centre and give substance details." }
+    ],
+    "videoText": "Instructional video coming soon.",
+    "quiz": [
+      { "q": "What should you NEVER do in poisoning?", "a": "Induce vomiting" },
+      { "q": "What information helps emergency services?", "a": "All of the above (person’s age, substance taken, time of exposure)" }
+    ]
+  },
+  {
+    "id": "seizure",
+    "title": "Seizure",
+    "category": "Medical",
+    "overviewText": "A seizure is caused by abnormal electrical activity in the brain.",
+    "whenToUse": [
+      "Uncontrolled shaking",
+      "Loss of awareness"
+    ],
+    "whenNotToUse": [
+      "Person is conscious and responsive"
+    ],
+    "keywords": ["seizure", "epilepsy"],
+    "steps": [
+      { "stepNumber": 1, "title": "Protect from injury", "description": "Clear nearby hazards and cushion the head." },
+      { "stepNumber": 2, "title": "Do not restrain", "description": "Do not hold the person down or put objects in their mouth." },
+      { "stepNumber": 3, "title": "Time it", "description": "Call emergency services if it lasts more than 5 minutes or repeats." },
+      { "stepNumber": 4, "title": "Recovery position after", "description": "Place the person on their side and monitor breathing once movements stop." }
+    ],
+    "videoText": "Instructional video coming soon.",
+    "quiz": [
+      { "q": "What should you NOT do during a seizure?", "a": "Put something in the person's mouth" },
+      { "q": "When should you call emergency services?", "a": "If seizure lasts over 5 minutes" }
+    ]
+  },
+  {
+    "id": "choking",
+    "title": "Choking",
+    "category": "Basic",
+    "overviewText": "Partial or complete blockage of the airway by a foreign object.",
+    "whenToUse": [
+      "Person cannot breathe, speak or cough effectively"
+    ],
+    "whenNotToUse": [
+      "Person can speak or cough forcefully"
+    ],
+    "keywords": ["choking", "airway obstruction"],
+    "steps": [
+      { "stepNumber": 1, "title": "Encourage coughing", "description": "If coughing is effective, encourage forceful coughs." },
+      { "stepNumber": 2, "title": "Back blows", "description": "Deliver firm back blows between shoulder blades." },
+      { "stepNumber": 3, "title": "Abdominal thrusts", "description": "Perform abdominal thrusts if back blows fail." }
+    ],
+    "videoText": "Instructional video coming soon.",
+    "quiz": [
+      { "q": "What is the first action for a choking adult who is still coughing?", "a": "Encourage coughing" }
+    ]
+  },
+  {
+    "id": "cardiac-arrest",
+    "title": "Cardiac arrest",
+    "category": "Basic",
+    "overviewText": "When the heart suddenly stops pumping effectively.",
+    "whenToUse": [
+      "Sudden collapse, unresponsive and not breathing normally"
+    ],
+    "whenNotToUse": [
+      "Person is breathing and conscious"
+    ],
+    "keywords": ["cardiac arrest", "cpr"],
+    "steps": [
+      { "stepNumber": 1, "title": "Call emergency services", "description": "Ask someone to call immediately and get an AED." },
+      { "stepNumber": 2, "title": "Start CPR", "description": "Begin chest compressions and follow AED instructions when available." }
+    ],
+    "videoText": "Instructional video coming soon.",
+    "quiz": [
+      { "q": "What should you get if available to help in cardiac arrest?", "a": "An AED (automated external defibrillator)" }
+    ]
+  }
+]

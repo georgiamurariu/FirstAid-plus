@@ -1,0 +1,13 @@
+[
+  {
+    "id": "guide-1",
+    "title": "CPR Basics",
+    "summary": "How to perform CPR on adults and children",
+    "steps": [
+      "Check scene safety",
+      "Check responsiveness",
+      "Call emergency services",
+      "Start chest compressions"
+    ]
+  }
+]

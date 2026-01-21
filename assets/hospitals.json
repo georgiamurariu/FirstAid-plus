@@ -1,0 +1,9 @@
+[
+  {
+    "id": "hospital-1",
+    "name": "City General Hospital",
+    "address": "123 Main St",
+    "phone": "+1-555-0100",
+    "location": { "lat": 40.7128, "lng": -74.0060 }
+  }
+]
